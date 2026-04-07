@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gushwork – Creative Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: distinctive pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  
+  <header class="sticky-header" id="stickyHeader" aria-label="Sticky navigation">
+    <div class="sticky-header__inner">
+      <a href="#" class="sticky-header__logo">Gush<span>work</span></a>
+      <nav class="sticky-header__nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--ghost">Contact Us</a>
+      </nav>
+      <!-- Hamburger for mobile -->
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid" aria-hidden="true"></div>
+
+    <!-- Inline top nav (only in hero, not sticky) -->
+    <nav class="hero__topnav" aria-label="Top navigation">
+      <a href="#" class="hero__topnav-logo">Gush<span>work</span></a>
+      <ul role="list">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn--outline">Contact Us</a></li>
+      </ul>
+      <button class="burger burger--hero" id="burgerHero" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Creative Digital Agency</p>
+      <h1 class="hero__headline">
+        We craft<br />
+        <em>experiences</em><br />
+        that matter.
+      </h1>
+      <p class="hero__sub">
+        Strategy, design &amp; development — built for brands<br class="br-desktop" />
+        that refuse to blend in.
+      </p>
+      <div class="hero__cta">
+        <a href="#work" class="btn btn--primary">View Our Work</a>
+        <a href="#about" class="btn btn--text">Learn More →</a>
+      </div>
+    </div>
+
+    <!-- Decorative floating shapes -->
+    <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+ 
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Brand Strategy</span><span class="ticker__dot">✦</span>
+      <span>UI/UX Design</span><span class="ticker__dot">✦</span>
+      <span>Web Development</span><span class="ticker__dot">✦</span>
+      <span>Motion Graphics</span><span class="ticker__dot">✦</span>
+      <span>SEO & Growth</span><span class="ticker__dot">✦</span>
+      <span>Brand Strategy</span><span class="ticker__dot">✦</span>
+      <span>UI/UX Design</span><span class="ticker__dot">✦</span>
+      <span>Web Development</span><span class="ticker__dot">✦</span>
+      <span>Motion Graphics</span><span class="ticker__dot">✦</span>
+      <span>SEO & Growth</span><span class="ticker__dot">✦</span>
+    </div>
+  </div>
+
+ 
+  <section class="work" id="work">
+    <div class="section-header">
+      <p class="section-label">Selected Work</p>
+      <h2 class="section-title">Projects we're<br /><em>proud of</em></h2>
+    </div>
+
+    
+    <div class="carousel" id="carousel" role="region" aria-label="Project carousel">
+      <!-- Prev / Next buttons -->
+      <button class="carousel__btn carousel__btn--prev" id="prevBtn" aria-label="Previous slide">&#8592;</button>
+      <button class="carousel__btn carousel__btn--next" id="nextBtn" aria-label="Next slide">&#8594;</button>
+
+      
+      <div class="carousel__track" id="carouselTrack">
+
+        <article class="carousel__slide" data-index="0">
+          <div class="carousel__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80"
+              alt="Neon Brand Identity project"
+              loading="lazy"
+            
+            <div class="zoom-preview" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=90"
+                alt=""
+              />
+            </div>
+            <div class="carousel__overlay">
+              <span class="carousel__tag">Branding</span>
+            </div>
+          </div>
+          <div class="carousel__info">
+            <h3>Neon Brand Identity</h3>
+            <p>Visual identity &amp; design system</p>
+          </div>
+        </article>
+
+        <article class="carousel__slide" data-index="1">
+          <div class="carousel__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&q=80"
+              alt="Mobile App UI project"
+              loading="lazy"
+            />
+            <div class="zoom-preview" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200&q=90"
+                alt=""
+              />
+            </div>
+            <div class="carousel__overlay">
+              <span class="carousel__tag">UI/UX</span>
+            </div>
+          </div>
+          <div class="carousel__info">
+            <h3>Mobile App UI</h3>
+            <p>End-to-end product design</p>
+          </div>
+        </article>
+
+        <article class="carousel__slide" data-index="2">
+          <div class="carousel__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80"
+              alt="E-commerce Redesign project"
+              loading="lazy"
+            />
+            <div class="zoom-preview" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&q=90"
+                alt=""
+              />
+            </div>
+            <div class="carousel__overlay">
+              <span class="carousel__tag">Web Dev</span>
+            </div>
+          </div>
+          <div class="carousel__info">
+            <h3>E-commerce Redesign</h3>
+            <p>Shopify custom theme &amp; CRO</p>
+          </div>
+        </article>
+
+        <article class="carousel__slide" data-index="3">
+          <div class="carousel__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=80"
+              alt="Motion Reel project"
+              loading="lazy"
+            />
+            <div class="zoom-preview" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&q=90"
+                alt=""
+              />
+            </div>
+            <div class="carousel__overlay">
+              <span class="carousel__tag">Motion</span>
+            </div>
+          </div>
+          <div class="carousel__info">
+            <h3>Motion Reel 2024</h3>
+            <p>Brand films &amp; animation</p>
+          </div>
+        </article>
+
+        <article class="carousel__slide" data-index="4">
+          <div class="carousel__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1614036417651-efe5912149d8?w=800&q=80"
+              alt="SaaS Dashboard project"
+              loading="lazy"
+            />
+            <div class="zoom-preview" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1614036417651-efe5912149d8?w=1200&q=90"
+                alt=""
+              />
+            </div>
+            <div class="carousel__overlay">
+              <span class="carousel__tag">SaaS</span>
+            </div>
+          </div>
+          <div class="carousel__info">
+            <h3>SaaS Dashboard</h3>
+            <p>Data visualisation &amp; UX</p>
+          </div>
+        </article>
+
+      </div><!-- /track -->
+
+      <!-- Dots -->
+      <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="Carousel slides"></div>
+    </div>
+  </section>
+
+  
+  <section class="services" id="services">
+    <div class="section-header">
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">Full-spectrum<br /><em>digital services</em></h2>
+    </div>
+    <div class="services__grid">
+      <div class="service-card">
+        <div class="service-card__icon" aria-hidden="true">01</div>
+        <h3>Brand Strategy</h3>
+        <p>Positioning, naming, messaging architecture, and the brand framework that anchors everything.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon" aria-hidden="true">02</div>
+        <h3>UI / UX Design</h3>
+        <p>User research, wireframes, prototypes, and pixel-perfect design systems ready to ship.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon" aria-hidden="true">03</div>
+        <h3>Web Development</h3>
+        <p>Performant, accessible websites and web apps — from static sites to complex SPAs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon" aria-hidden="true">04</div>
+        <h3>Motion & Content</h3>
+        <p>Brand films, explainers, social assets, and motion graphics that stop the scroll.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about__text">
+      <p class="section-label">About Gushwork</p>
+      <h2 class="section-title">A small team with<br /><em>big ambitions</em></h2>
+      <p>
+        We're a boutique creative agency headquartered in Bengaluru. We partner with startups
+        and established brands alike to create digital work that is thoughtful, precise, and built
+        to last.
+      </p>
+      <p>
+        We believe great design solves problems — and great development brings that design
+        to life without compromise.
+      </p>
+      <a href="#contact" class="btn btn--primary">Let's Talk</a>
+    </div>
+    <div class="about__stats">
+      <div class="stat">
+        <span class="stat__num">80+</span>
+        <span class="stat__label">Projects Delivered</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">6+</span>
+        <span class="stat__label">Years Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">40+</span>
+        <span class="stat__label">Happy Clients</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">12</span>
+        <span class="stat__label">Awards Won</span>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Ready to build<br /><em>something great?</em></h2>
+      <p class="contact__sub">Drop us a line — we'd love to hear about your project.</p>
+      <a href="mailto:hello@gushwork.com" class="btn btn--primary btn--lg">hello@gushwork.com</a>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#" class="footer__logo">Gush<span>work</span></a>
+      <p class="footer__copy">&copy; 2024 Gushwork. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Dribbble</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
